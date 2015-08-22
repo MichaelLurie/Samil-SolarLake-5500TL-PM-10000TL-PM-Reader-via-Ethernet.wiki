@@ -2,6 +2,13 @@ Welcome to the Samil-SolarLake-5500TL-PM-10000TL-PM-Reader-via-Ethernet wiki!
 
 The information provided on this page will allow you to get status-data from the Samil SolarLake-inverters via the ethernet-interface. In the repository you will find two examples how do use it in PHP and Python.
 
+<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+<input type="hidden" name="cmd" value="_s-xclick">
+<input type="hidden" name="hosted_button_id" value="HG48522LSP9ZS">
+<input type="image" src="https://www.paypalobjects.com/de_DE/CH/i/btn/btn_donateCC_LG.gif" border="0" name="submit" alt="Jetzt einfach, schnell und sicher online bezahlen – mit PayPal.">
+<img alt="" border="0" src="https://www.paypalobjects.com/de_DE/i/scr/pixel.gif" width="1" height="1">
+</form>
+
 Broadcast and keep alive
 Software send the following package:
 To port 60000: 55 AA 00 0C 01 00 00 00 00 07 00 00 00 00 01 13 
