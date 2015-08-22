@@ -1,5 +1,7 @@
 Welcome to the Samil-SolarLake-5500TL-PM-10000TL-PM-Reader-via-Ethernet wiki!
 
+The information provided on this page will allow you to get status-data from the Samil SolarLake-inverters via the ethernet-interface. In the repository you will find two examples how do use it in PHP and Python.
+
 Broadcast and keep alive
 Software send the following package:
 To port 60000: 55 AA 00 0C 01 00 00 00 00 07 00 00 00 00 01 13 
